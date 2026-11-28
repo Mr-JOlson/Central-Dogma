@@ -1,5 +1,11 @@
 # Central Dogma
 
+Interactive web app for the central dogma of molecular biology. Open `index.html` through a local static server, or use the copy on [physicsy.com/central-dogma/](https://www.physicsy.com/central-dogma/).
+
+The app is one gene, four modules: a 3D B-form helix, then frame-by-frame replication, transcription, and translation. Frame lists, sources, and the event in each frame are in [FRAMES.md](FRAMES.md). `npm test` checks the helix geometry and that the frames match that note.
+
+No build step. Three.js is loaded from the jsDelivr CDN. Everything else is in this repository. License: MIT.
+
 Interactive web app for high school biology students. Four linked modules that move from DNA structure to the three core processes of the central dogma. All modules share a single color palette, label style, and definition system.
 
 Deployed as a static site (GitHub Pages) and linked from [physicsy.com](https://www.physicsy.com).
